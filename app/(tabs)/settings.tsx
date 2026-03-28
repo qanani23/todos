@@ -4,7 +4,7 @@ import { Text, View } from 'react-native'
 const SettingsScreen = () => {
   return (
     <View>
-      <Text>Settings screen is displayed here</Text>
+      <Text>Settings screen is here</Text>
     </View>
   )
 }
